@@ -195,4 +195,4 @@ Apache-2.0 — see [LICENSE](LICENSE).
 
 **Tarek Masryo** — AI/ML Engineer
 
-GitHub: [@tarekmasryo](https://github.com/tarekmasryo) · Kaggle: [@tarekmasryo](https://www.kaggle.com/tarekmasryo) · Portfolio: [tarekmasryo.github.io](https://tarekmasryo.github.io)
+GitHub: [@tarekmasryo](https://github.com/tarekmasryo) · Kaggle: [@tarekmasryo](https://www.kaggle.com/tarekmasryo) · Portfolio: [tarekmasryo.com](https://tarekmasryo.com)
